@@ -73,6 +73,8 @@ section h2{font-size:2rem;text-align:center;margin-bottom:12px;line-height:1.2}
 footer{background:var(--noche);color:#c9d2e3;font-size:.88rem;padding:36px 0}footer a{color:#fff}
 footer .row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
 @media(max-width:900px){.hero .wrap,.grid4,.grid2,.videobox{grid-template-columns:1fr}.hero h1{font-size:1.9rem}nav a:not(.btn){display:none}.videobox video{max-width:360px;margin:auto}}
+.clips{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.clip{position:relative;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 6px 22px rgba(20,33,61,.15)}.clip video{width:100%;aspect-ratio:9/16;object-fit:cover}.clip .pill{position:absolute;top:12px;left:12px}
+@media(max-width:900px){.clips{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -83,7 +85,7 @@ footer .row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
 <span class="name"><span class="z">Zalia</span><span class="e">ENERGÍA</span></span>
 <svg width="41" height="34" viewBox="0 0 64 52" aria-hidden="true"><polyline points="4,48 4,26 22,12 22,26 40,12 40,26 58,12 58,48 4,48" fill="none" stroke="#0E5E3B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="4,26 22,12 22,26 40,12 40,26 58,12" fill="none" stroke="#1E9E5A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><rect x="26" y="34" width="12" height="14" rx="1" fill="#0E5E3B"/></svg>
 </a>
-<nav><a href="tel:+34613229000">📞 613 22 90 00</a><a href="#obras">Nuestras obras</a><a href="#como">Cómo funciona</a><a href="#faq">Preguntas</a><a class="btn" href="#formulario">Estudio gratuito</a></nav>
+<nav><a href="tel:+34613229000">📞 613 22 90 00</a><a href="#obras">Nuestras obras</a><a href="#videos">Vídeos</a><a href="#como">Cómo funciona</a><a href="#faq">Preguntas</a><a class="btn" href="#formulario">Estudio gratuito</a></nav>
 </div></header>
 
 <div class="hero"><div class="wrap">
@@ -129,8 +131,15 @@ footer .row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
 </div>
 </div></section>
 
+<section id="videos"><div class="wrap">
+<p class="kicker">Vídeos reales</p>
+<h2>Nuestras obras en vídeo</h2>
+<p class="lead">Grabado por nuestros instaladores en la obra: el desván antes de aislar y después del aislante soplado.</p>
+<div class="clips"><div class="clip"><video autoplay muted loop playsinline preload="metadata" poster="obra_antes_1.jpg" aria-label="Desván sin aislar"><source src="obra_antes_1.mp4" type="video/mp4"></video><span class="pill a">ANTES</span></div><div class="clip"><video autoplay muted loop playsinline preload="metadata" poster="obra_antes_2.jpg" aria-label="Desván sin aislar, otra zona"><source src="obra_antes_2.mp4" type="video/mp4"></video><span class="pill a">ANTES</span></div><div class="clip"><video autoplay muted loop playsinline preload="metadata" poster="obra_despues_1.jpg" aria-label="Desván con aislante soplado"><source src="obra_despues_1.mp4" type="video/mp4"></video><span class="pill d">DESPUÉS</span></div><div class="clip"><video autoplay muted loop playsinline preload="metadata" poster="obra_despues_2.jpg" aria-label="Capa de aislante en todo el desván"><source src="obra_despues_2.mp4" type="video/mp4"></video><span class="pill d">DESPUÉS</span></div></div>
+</div></section>
+
 <section style="background:var(--crema)"><div class="wrap videobox">
-<video controls muted playsinline preload="none" poster="video_poster.jpg"><source src="zalia_obra.mp4" type="mp4">Tu navegador no puede reproducir este vídeo.</video>
+<video controls muted playsinline preload="none" poster="video_poster.jpg"><source src="zalia_obra.mp4" type="video/mp4">Tu navegador no puede reproducir este vídeo.</video>
 <div>
 <p class="kicker">Vídeo real</p>
 <h2>Así trabajamos en Zalia Energía</h2>
