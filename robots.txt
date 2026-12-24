@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://certificado-cae.es/sitemap.xml
